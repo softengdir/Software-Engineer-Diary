@@ -24,35 +24,35 @@ export const navLinks = [
 export const clientReviews = [
   {
     id: 1,
-    name: 'Emily Johnson',
-    position: 'Marketing Director at GreenLeaf',
-    img: 'assets/review1.png',
+    name: 'Rahim Uddin',
+    position: 'Computer Science Student, Chittagong',
+    img: 'assets/review3.jpg',
     review:
-      'Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.',
+      'Before joining Software Engineer Diary, I struggled to solve basic algorithm problems. Their Bangla explanations and step-by-step LeetCode sessions helped me understand concepts I once found impossible. Now, I feel confident.',
   },
   {
     id: 2,
-    name: 'Mark Rogers',
-    position: 'Founder of TechGear Shop',
-    img: 'assets/review2.png',
+    name: 'Tania Akter',
+    position: 'University Student, Dhaka',
+    img: 'assets/review2.jpg',
     review:
-      'Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional! Fantastic work.',
+      'What makes this platform different is its heart. They truly care about students who can’t afford paid courses. Through their mentorship, I built my first web app and learned how to collaborate in a real software project. It changed my direction completely.',
   },
   {
     id: 3,
-    name: 'John Dohsas',
-    position: 'Project Manager at UrbanTech ',
-    img: 'assets/review3.png',
+    name: 'Sabbir Ahmed',
+    position: 'Rural Student, Mymensingh',
+    img: 'assets/review1.jpeg',
     review:
-      'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
+      'I come from a small village where we don’t even have proper computer teachers. Software Engineer Diary made it possible for me to learn coding, databases, and problem solving online — all in Bangla. This project gave me hope that I can become a software engineer too.',
   },
   {
     id: 4,
-    name: 'Ether Smith',
-    position: 'CEO of BrightStar Enterprises',
-    img: 'assets/review4.png',
+    name: 'Radhika saha',
+    position: 'Volunteer Mentor',
+    img: 'assets/review4.jpg',
     review:
-      'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend backend dev are top-notch.',
+      'Teaching at Software Engineer Diary has been one of the most rewarding experiences of my career. Watching students from different parts of Bangladesh grow from beginners to confident developers proves how powerful accessible education can be.',
   },
 ];
 
@@ -99,10 +99,10 @@ export const myProjects = [
     ],
   },
   {
-    title: 'LiveDoc - Real-Time Google Docs Clone',
-    desc: 'LiveDoc is a powerful collaborative app that elevates the capabilities of real-time document editing. As an enhanced version of Google Docs, It supports millions of collaborators simultaneously, ensuring that every change is captured instantly and accurately.',
+    title: 'Programs & Courses',
+    desc: 'Programming Fundamentals -C, C++, Python,javascript, and Java from scratch with problem-solving practice. || Data Structures & Algorithms -Step-by-step LeetCode-style challenges and explanations in Bangla to master coding interviews. || Machine Learning & AI -Hands-on projects and tutorials for beginners who want to dive into ML. ||Game Development -Learn Unity and game logic — turning creativity into playable experiences. ||Databases & Backend Development -From SQL basics to building complete web backends with real-world examples. ',
     subdesc:
-      'With LiveDoc, users can experience the future of collaboration, where multiple contributors work together in real time without any lag, by using Next.js and Liveblocks newest features.',
+      'DevOps & Cloud (Coming Soon) -Docker, Kubernetes, and cloud deployment made easy for beginners.',
     href: 'https://www.youtube.com/watch?v=y5vE8y_f_OM',
     texture: '/textures/project/project2.mp4',
     logo: '/assets/project-logo2.png',
@@ -136,10 +136,10 @@ export const myProjects = [
     ],
   },
   {
-    title: 'CarePulse - Health Management System',
-    desc: 'An innovative healthcare platform designed to streamline essential medical processes. It simplifies patient registration, appointment scheduling, and medical record management, providing a seamless experience for both healthcare providers and patients.',
+    title: 'Career Readiness: Building Your Path to the Global Tech Industry',
+    desc: 'At Software Engineer Diary, we go beyond just teaching coding skills — we prepare our learners for real-world success.Our Career Readiness Program provides practical guidance to help students confidently navigate the professional world of technology.We offer:Internship Preparation: Learn how to find, apply for, and succeed in local and international internships.Interview Training: Practice coding interviews (LeetCode-style), system design discussions, and soft-skill sessions to boost your confidence.Resume & Portfolio Support: Get help creating impactful resumes, GitHub profiles, and personal portfolios that stand out to global employers.Career Mentorship: Connect with experienced software engineers who share insights about workplace culture, freelancing, and remote work opportunities.International Opportunities: Guidance on scholarships, exchange programs, and pathways to study or work abroad in top tech ecosystems.',
     subdesc:
-      'With a focus on efficiency, CarePulse integrantes complex forms and SMS notifications, by using Next.js, Appwrite, Twillio and Sentry that enhance operational workflows.',
+      'Whether your dream is to work at a global tech company or launch your own startup, we’ll help you build the mindset, skillset, and confidence to get there.',
     href: 'https://www.youtube.com/watch?v=lEflo_sc82g',
     texture: '/textures/project/project3.mp4',
     logo: '/assets/project-logo3.png',
@@ -175,10 +175,10 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Horizon - Online Banking Platform',
-    desc: 'Horizon is a comprehensive online banking platform that offers users a centralized finance management dashboard. It allows users to connect multiple bank accounts, monitor real-time transactions, and seamlessly transfer money to other users.',
+    title: '🧑‍💻 Team & Mentors',
+    desc: 'Our mentors are experienced software engineers and educators from Bangladesh and abroad, passionate about sharing knowledge and empowering the next generation.',
     subdesc:
-      'Built with Next.js 14 Appwrite, Dwolla and Plaid, Horizon ensures a smooth and secure banking experience, tailored to meet the needs of modern consumers.',
+      'You can list key members like:Anik Hasan – Founder & Software Engineer 🧑‍💻Abduk Rahim– Machine Learning Specialist🧑‍💻Kurshida Sultana – Co-Founder & Instructor',
     href: 'https://www.youtube.com/watch?v=PuOVqP_cjkE',
     texture: '/textures/project/project4.mp4',
     logo: '/assets/project-logo4.png',
@@ -212,10 +212,10 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Imaginify - AI Photo Manipulation App',
-    desc: 'Imaginify is a groundbreaking Software-as-a-Service application that empowers users to create stunning photo manipulations using AI technology. With features like AI-driven image editing, a payments system, and a credits-based model.',
+    title: '🌍 Get Involved',
+    desc: 'For Students -Learn at your own pace. Join our community. Ask questions. Build your career.🌍For Mentors -Volunteer your time to teach and guide aspiring developers. Together, we can change lives.',
     subdesc:
-      'Built with Next.js 14, Cloudinary AI, Clerk, and Stripe, Imaginify combines cutting-edge technology with a user-centric approach. It can be turned into a side income or even a full-fledged business.',
+      '🌍For Donors -Your contribution helps us keep education free. Support laptops, internet access, and workshops for rural students.',
     href: 'https://www.youtube.com/watch?v=Ahwoks_dawU',
     texture: '/textures/project/project5.mp4',
     logo: '/assets/project-logo5.png',

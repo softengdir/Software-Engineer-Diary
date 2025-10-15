@@ -26,7 +26,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center py-5 mx-auto c-space">
           <a href="/" className="text-neutral-400 font-bold text-xl hover:text-white transition-colors">
            <img
-      src="/assets/sed.png" // replace with your logo path
+      src="/assets/logo my channel.png" // replace with your logo path
       alt="Company Logo"
       className="w-12 h-12 mr-2" // adjust size and spacing
     />
